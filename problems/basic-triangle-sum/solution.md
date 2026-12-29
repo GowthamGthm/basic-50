@@ -18,3 +18,19 @@ class Solution:
                 total += j
         return total
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int triangleSum(int n) {
+        int total = 0;
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) total += j;
+        }
+        return total;
+    }
+
+}
+```

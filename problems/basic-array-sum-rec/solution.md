@@ -18,3 +18,19 @@ class Solution:
             return 0
         return nums[0] + self.arraySumRec(nums[1:])
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int arraySumRec(int[] nums) {
+        return sumHelper(nums, 0);
+    }
+    private int sumHelper(int[] nums, int i) {
+        if (i >= nums.length) return 0;
+        return nums[i] + sumHelper(nums, i + 1);
+    }
+
+}
+```

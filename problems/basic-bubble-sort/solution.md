@@ -21,3 +21,25 @@ class Solution:
                     a[j], a[j + 1] = a[j + 1], a[j]
         return a
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int[] bubbleSort(int[] nums) {
+        int[] a = nums.clone();
+        for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j + 1 < a.length - i; j++) {
+                if (a[j] > a[j + 1]) {
+                    int t = a[j];
+                    a[j] = a[j + 1];
+                    a[j + 1] = t;
+                }
+            }
+        }
+        return a;
+    }
+
+}
+```

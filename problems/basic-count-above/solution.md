@@ -20,3 +20,19 @@ class Solution:
                 count += 1
         return count
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int countAbove(int[] nums, int t) {
+        int count = 0;
+        for (int x : nums) {
+            if (x > t) count++;
+        }
+        return count;
+    }
+
+}
+```

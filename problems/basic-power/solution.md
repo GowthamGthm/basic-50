@@ -17,3 +17,17 @@ class Solution:
             result *= base
         return result
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int power(int base, int exp) {
+        int result = 1;
+        for (int i = 0; i < exp; i++) result *= base;
+        return result;
+    }
+
+}
+```

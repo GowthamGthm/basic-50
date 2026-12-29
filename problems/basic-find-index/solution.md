@@ -19,3 +19,18 @@ class Solution:
                 return i
         return -1
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int findIndex(int[] nums, int target) {
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] == target) return i;
+        }
+        return -1;
+    }
+
+}
+```

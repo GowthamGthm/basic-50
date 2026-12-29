@@ -19,3 +19,18 @@ class Solution:
                 return True
         return False
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public boolean containsValue(int[] nums, int target) {
+        for (int x : nums) {
+            if (x == target) return true;
+        }
+        return false;
+    }
+
+}
+```

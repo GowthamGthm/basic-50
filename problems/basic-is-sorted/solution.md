@@ -19,3 +19,18 @@ class Solution:
                 return False
         return True
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public boolean isSorted(int[] nums) {
+        for (int i = 1; i < nums.length; i++) {
+            if (nums[i] < nums[i - 1]) return false;
+        }
+        return true;
+    }
+
+}
+```

@@ -14,3 +14,15 @@ class Solution:
     def isEven(self, n: int) -> bool:
         return n % 2 == 0
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public boolean isEven(int n) {
+        return n % 2 == 0;
+    }
+
+}
+```

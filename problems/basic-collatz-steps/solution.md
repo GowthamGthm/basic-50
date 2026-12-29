@@ -18,3 +18,17 @@ class Solution:
             return 1 + self.collatzSteps(n // 2)
         return 1 + self.collatzSteps(3 * n + 1)
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int collatzSteps(int n) {
+        if (n == 1) return 0;
+        if (n % 2 == 0) return 1 + collatzSteps(n / 2);
+        return 1 + collatzSteps(3 * n + 1);
+    }
+
+}
+```

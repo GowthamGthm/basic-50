@@ -18,3 +18,16 @@ class Solution:
             return [a, b]
         return [b, a]
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int[] sortTwo(int a, int b) {
+        if (a <= b) return new int[]{a, b};
+        return new int[]{b, a};
+    }
+
+}
+```

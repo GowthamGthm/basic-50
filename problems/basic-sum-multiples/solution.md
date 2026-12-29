@@ -18,3 +18,19 @@ class Solution:
                 total += i
         return total
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int sumMultiples(int n, int k) {
+        int total = 0;
+        for (int i = 1; i <= n; i++) {
+            if (i % k == 0) total += i;
+        }
+        return total;
+    }
+
+}
+```

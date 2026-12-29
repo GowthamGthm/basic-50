@@ -16,3 +16,16 @@ class Solution:
             return -n
         return n
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int absVal(int n) {
+        if (n < 0) return -n;
+        return n;
+    }
+
+}
+```

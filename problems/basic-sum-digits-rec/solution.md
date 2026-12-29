@@ -16,3 +16,16 @@ class Solution:
             return n
         return n % 10 + self.sumDigitsRec(n // 10)
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int sumDigitsRec(int n) {
+        if (n < 10) return n;
+        return n % 10 + sumDigitsRec(n / 10);
+    }
+
+}
+```

@@ -19,3 +19,18 @@ class Solution:
             best = c
         return best
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int maxOfThree(int a, int b, int c) {
+        int best = a;
+        if (b > best) best = b;
+        if (c > best) best = c;
+        return best;
+    }
+
+}
+```

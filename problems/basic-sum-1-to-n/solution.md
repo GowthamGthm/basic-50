@@ -17,3 +17,17 @@ class Solution:
             total += i
         return total
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int sumUpTo(int n) {
+        int total = 0;
+        for (int i = 1; i <= n; i++) total += i;
+        return total;
+    }
+
+}
+```

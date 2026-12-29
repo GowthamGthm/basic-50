@@ -16,3 +16,16 @@ class Solution:
             return s
         return self.reverseTextRec(s[1:]) + s[0]
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public String reverseTextRec(String s) {
+        if (s.length() <= 1) return s;
+        return reverseTextRec(s.substring(1)) + s.charAt(0);
+    }
+
+}
+```

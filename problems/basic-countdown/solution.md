@@ -16,3 +16,17 @@ class Solution:
     def countdown(self, n: int) -> List[int]:
         return [n - i for i in range(n)]
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int[] countdown(int n) {
+        int[] ans = new int[n];
+        for (int i = 0; i < n; i++) ans[i] = n - i;
+        return ans;
+    }
+
+}
+```

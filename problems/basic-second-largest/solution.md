@@ -17,3 +17,21 @@ class Solution:
         mx = max(nums)
         return max(x for x in nums if x < mx)
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int secondLargest(int[] nums) {
+        int max = nums[0];
+        for (int x : nums) if (x > max) max = x;
+        int second = Integer.MIN_VALUE;
+        for (int x : nums) {
+            if (x < max && x > second) second = x;
+        }
+        return second;
+    }
+
+}
+```

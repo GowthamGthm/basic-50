@@ -17,3 +17,17 @@ class Solution:
             result *= i
         return result
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int factorial(int n) {
+        int result = 1;
+        for (int i = 2; i <= n; i++) result *= i;
+        return result;
+    }
+
+}
+```

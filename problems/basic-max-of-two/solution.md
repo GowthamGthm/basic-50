@@ -16,3 +16,16 @@ class Solution:
             return a
         return b
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int maxOfTwo(int a, int b) {
+        if (a >= b) return a;
+        return b;
+    }
+
+}
+```

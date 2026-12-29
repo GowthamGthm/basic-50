@@ -20,3 +20,18 @@ class Solution:
             return "Warm"
         return "Hot"
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public String tempAdvice(int t) {
+        if (t < 0) return "Freezing";
+        if (t < 15) return "Cold";
+        if (t < 25) return "Warm";
+        return "Hot";
+    }
+
+}
+```

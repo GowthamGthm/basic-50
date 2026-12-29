@@ -17,3 +17,17 @@ class Solution:
             count += 1
         return count
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int strLength(String s) {
+        int count = 0;
+        for (int i = 0; i < s.length(); i++) count++;
+        return count;
+    }
+
+}
+```

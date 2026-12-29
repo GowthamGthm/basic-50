@@ -15,3 +15,17 @@ class Solution:
         parts = s.split()
         return len(parts)
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int countWords(String s) {
+        String t = s.trim();
+        if (t.isEmpty()) return 0;
+        return t.split("\\s+").length;
+    }
+
+}
+```

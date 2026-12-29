@@ -21,3 +21,21 @@ class Solution:
                     count += 1
         return count
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int countPairs(int[] nums, int target) {
+        int count = 0;
+        for (int i = 0; i < nums.length; i++) {
+            for (int j = i + 1; j < nums.length; j++) {
+                if (nums[i] + nums[j] == target) count++;
+            }
+        }
+        return count;
+    }
+
+}
+```

@@ -18,3 +18,20 @@ class Solution:
             n //= 10
         return total
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public int sumOfDigits(int n) {
+        int total = 0;
+        while (n > 0) {
+            total += n % 10;
+            n /= 10;
+        }
+        return total;
+    }
+
+}
+```

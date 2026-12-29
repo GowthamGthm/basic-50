@@ -18,3 +18,17 @@ class Solution:
             return False
         return year % 4 == 0
 ```
+
+## Java Solution
+
+```java
+import java.util.*;
+class Solution {
+    public boolean isLeapYear(int year) {
+        if (year % 400 == 0) return true;
+        if (year % 100 == 0) return false;
+        return year % 4 == 0;
+    }
+
+}
+```
